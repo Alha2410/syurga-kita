@@ -1,0 +1,12 @@
+{
+  "name": "Syurga Kita", "short_name": "Syurga Kita", "lang": "ms",
+  "description": "Membina rumah di syurga, membangun syurga dalam rumah tangga.",
+  "start_url": "./", "scope": "./", "display": "standalone", "orientation": "portrait",
+  "background_color": "#F7F4EF", "theme_color": "#3F6B55",
+  "icons": [
+    {"src": "icon.svg", "sizes": "any", "type": "image/svg+xml"},
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
